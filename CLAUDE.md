@@ -10,6 +10,18 @@ Course materials for **Claude Code in Practice** (taught on Maven) — a hands-o
 - Co-instructor: Aishwarya Ashok
 - Maven course: https://maven.com/boring-bot/claude-code-in-practice
 
+## About me and this copy
+
+_Items still in [brackets] are not filled in yet. Ask me rather than guessing._
+
+- I'm a Abhiram Nagabothu, using this repo to learn claude code
+- Experience: terminal good enough, Git good, coding good
+- Current focus: Module All
+- Working style: [explain each step / just do it]
+- Put my own work in: Abhiram. Ask before changing course files: yes
+- Commit or push: [only when I ask]
+- API keys I have: [names only, never the keys themselves]
+
 ## Repo structure
 
 ```
