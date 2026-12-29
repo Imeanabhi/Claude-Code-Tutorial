@@ -5,10 +5,6 @@
 Course materials for **Claude Code in Practice** (taught on Maven) — a hands-on course that teaches product managers to ship real things using Claude Code without relying on engineering.
 
 - Audience: Product managers and non-engineers learning to build with Claude Code
-- Status: Active (live cohorts running)
-- Instructor: Hamza Farooq (Traversaal.ai, UCLA Anderson, ex-Google)
-- Co-instructor: Aishwarya Ashok
-- Maven course: https://maven.com/boring-bot/claude-code-in-practice
 
 ## About me and this copy
 
